@@ -69,6 +69,7 @@ Este dataset fue originalmente publicado por IBM Sample Data Sets y está dispon
 ## 4.1 Visualizaciones generadas
 
 - 📊 **Matriz de Confusión** – Mide el desempeño del modelo.
+
 - 📈 **Importancia de Características** – Permite identificar las variables más influyentes.
 - 🧩 **Distribución de Categorías de Clientes vs Churn** – Observa el comportamiento de abandono por tipo.
 - 📊 **ARPU vs Total de Servicios por Categoría** – Relación entre ingresos y cantidad de servicios contratados.
