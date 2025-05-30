@@ -4,7 +4,33 @@
 
 Este proyecto utiliza aprendizaje automático para analizar la tasa de abandono de clientes (_churn_) en una empresa de telecomunicaciones. Empleando el dataset `telco_customer.csv`, se desarrollan modelos predictivos y visualizaciones para identificar patrones y factores críticos que influyen en la pérdida de clientes.
 
+Este dataset fue originalmente publicado por IBM Sample Data Sets y está disponible en plataformas como:
+
+    IBM Watson Analytics (original)
+
+    Kaggle – Telco Customer Churn
 ---
+## 📊 Descripción general
+
+    Contexto: Datos de clientes de una empresa de telecomunicaciones ficticia.
+
+    Objetivo: Predecir si un cliente abandonará el servicio (Churn: Yes/No).
+
+    Tamaño: 7043 registros y ~21 columnas.
+
+## 🔑 Principales variables
+
+| **Columna**        | **Significado**                                               |
+|--------------------|---------------------------------------------------------------|
+| `customerID`       | Identificador único del cliente                                |
+| `tenure`           | Meses como cliente                                             |
+| `MonthlyCharges`   | Facturación mensual                                            |
+| `TotalCharges`     | Total facturado durante su contrato                            |
+| `Contract`         | Tipo de contrato (`Mensual`, `1 año`, `2 años`)                |
+| `InternetService`  | Tipo de conexión (`DSL`, `Fiber optic`, `No`)                  |
+| `TechSupport`      | Si tiene soporte técnico incluido                              |
+| `Churn`            | **Variable objetivo** (abandono del cliente: `Yes` / `No`)     |
+
 
 ## 2. Marco teórico
 
